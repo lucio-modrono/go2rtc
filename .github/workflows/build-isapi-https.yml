@@ -35,4 +35,6 @@ jobs:
           file: docker/Dockerfile
           platforms: linux/amd64
           push: true
-          tags: ghcr.io/lucio-modrono/go2rtc:isapi-https
+          tags: |
+            ghcr.io/lucio-modrono/go2rtc:isapi-https
+            ghcr.io/lucio-modrono/go2rtc:1.0.0
